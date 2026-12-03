@@ -273,6 +273,16 @@ outputs:
       - script:
         # grep pin-it output for python dependency
         - pin-it rubin-env-nosysroot | grep "python="
+        # thread env var activation scripts are installed and behave as expected
+        - test -f "${PREFIX}/etc/conda/activate.d/rubin-env-nosysroot_threads_activate.sh"
+        - test -f "${PREFIX}/etc/conda/deactivate.d/rubin-env-nosysroot_threads_deactivate.sh"
+        - >-
+          env -u OMP_NUM_THREADS OMP_PROC_BIND=true bash -c '
+          . "${PREFIX}/etc/conda/activate.d/rubin-env-nosysroot_threads_activate.sh" &&
+          [ "${OMP_NUM_THREADS}" = 1 ] && [ "${OMP_PROC_BIND}" = true ] &&
+          . "${PREFIX}/etc/conda/deactivate.d/rubin-env-nosysroot_threads_deactivate.sh" &&
+          [ -z "${OMP_NUM_THREADS+x}" ] && [ "${OMP_PROC_BIND}" = true ] &&
+          [ -z "${CONDA_RUBINENV_THREAD_VARS+x}" ]'
         # ensure the pinned python matches the build variant
         - if: match(python, "3.13.*")
           then:
