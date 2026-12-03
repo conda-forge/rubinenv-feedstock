@@ -91,7 +91,7 @@ ndarray:
 numpy:
   - '2.4'
 starlink_ast:
-  - '9.5.0'
+  - '9.6.0'
 wcslib:
   - '8'
 xpa:
