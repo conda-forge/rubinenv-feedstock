@@ -79,7 +79,7 @@ python:
 rust_compiler:
 - rust
 starlink_ast:
-- 9.5.0
+- 9.6.0
 target_platform:
 - linux-aarch64
 wcslib:
