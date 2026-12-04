@@ -65,7 +65,7 @@ cfitsio:
 eigen:
   - '3.4'
 gsl:
-  - '2.7'
+  - '2.8'
 libaprutil:
   - '1'
 libboost_python_devel:
