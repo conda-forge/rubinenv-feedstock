@@ -124,7 +124,7 @@ outputs:
         # run-like
         - aiohttp <3.14 # DM-55190
         - alembic >=1.17.2
-        - astropy-base >=7.2.1,<8
+        - astropy-base >=7.2.4,<8
         - astroplan >=0.10.1
         - astroquery ==0.4.9
         - autograd >=1.8.0
