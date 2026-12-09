@@ -260,7 +260,7 @@ outputs:
         - sphinx-click >=6.2.0
         - sqlalchemy >=2.0.54,<2.1 # DM-56242
         - sqlite >=3.53
-        - starlink-pyast >=4.2,<=4.3.0 # DM-57407
+        - starlink-pyast >=4.2,<=4.4.0
         - threadpoolctl >=3.7.0
         - torchvision >=0.26.0
         - tqdm >=4.70.0
