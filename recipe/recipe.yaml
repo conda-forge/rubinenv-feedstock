@@ -1,7 +1,7 @@
 context:
   name: "rubin-env"
   version: "14.2.0dev"
-  build_number: 1
+  build_number: 2
   linux_gxx_abi_version: 1020
   osx_gxx_abi_version: 1002
 
@@ -256,7 +256,7 @@ outputs:
         - sphinxcontrib-doxylink >=1.13
         - sphinx-automodapi >=0.22.0
         - sphinx-click >=6.2.0
-        - sqlalchemy >=2.0.54,<2.1 # DM-56242
+        - sqlalchemy >=2.0.54,<2.2
         - sqlite >=3.53
         - starlink-pyast >=4.2,<5.0
         - threadpoolctl >=3.7.0
