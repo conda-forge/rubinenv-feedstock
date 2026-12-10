@@ -37,7 +37,7 @@ fortran_compiler:
 fortran_compiler_version:
 - '15'
 gsl:
-- '2.7'
+- '2.8'
 libaprutil:
 - '1'
 libblas:
@@ -79,7 +79,7 @@ python:
 rust_compiler:
 - rust
 starlink_ast:
-- 9.5.0
+- 9.6.0
 target_platform:
 - osx-arm64
 wcslib:
