@@ -1,7 +1,7 @@
 context:
   name: "rubin-env"
   version: "14.1.0"
-  build_number: 2
+  build_number: 3
   linux_gxx_abi_version: 1019
   osx_gxx_abi_version: 1002
 
@@ -185,7 +185,7 @@ outputs:
         - healsparse >=1.15.0
         - hpgeom >=1.5.0
         - htcondor >=24.0,<24.1
-        - httpx2 >=2.2.13 # RFC-1191
+        - httpx2 >=2.2.13,<2.18  # RFC-1191, DM-57438
         - humanize >=4.16.0
         - idds-client >=2.6.1
         - idds-doma >=2.6.1
