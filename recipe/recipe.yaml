@@ -1,7 +1,7 @@
 context:
   name: "rubin-env"
   version: "14.2.0dev"
-  build_number: 2
+  build_number: 3
   linux_gxx_abi_version: 1020
   osx_gxx_abi_version: 1002
 
@@ -152,6 +152,7 @@ outputs:
         - boto3 >=1.43.46
         - botocore >=1.43.46
         - bottleneck >=1.6.0
+        - breathe >=5.1.0 # RFC-1216
         - if: linux and x86_64
           then: cassandra-driver >=3.29.3
         - click >=8.5.0
