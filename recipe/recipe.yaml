@@ -1,6 +1,6 @@
 context:
   name: "rubin-env"
-  version: "12.6.0"
+  version: "12.6.1"
   build_number: 0
   linux_gxx_abi_version: 1019
   osx_gxx_abi_version: 1002
@@ -330,7 +330,7 @@ outputs:
         - pyshp >=3.0.2  # (*): geospatial, use unknown
         - python-snappy >=0.7.3  # DM-24304
         - python-socketio >=5.14.3  # (*): for Kafka interaction?
-        - pyvo >=1.9.1  # DM-55499
+        - pyvo ==1.9.1  # DM-55499
         - regions >=0.11  # (*): astropy plugin
         - reproject >= 0.19.0  # RFC-1152
         - ripgrep >=15.1.0  # (*): fast recursive grep; seems useful
