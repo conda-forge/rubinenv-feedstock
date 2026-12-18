@@ -73,10 +73,10 @@ Current release info
 Installing rubin-env
 ====================
 
-Installing `rubin-env` from the `conda-forge` channel can be achieved by adding `conda-forge` to your channels with:
+Installing `rubin-env` from the `conda-forge/label/rubin-env_dev` channel can be achieved by adding `conda-forge/label/rubin-env_dev` to your channels with:
 
 ```
-conda config --add channels conda-forge
+conda config --add channels conda-forge/label/rubin-env_dev
 conda config --set channel_priority strict
 ```
 
@@ -122,7 +122,7 @@ It is possible to list all of the versions of `rubin-env` available on your plat
 <summary>With conda</summary>
 
 ```
-conda search rubin-env --channel conda-forge
+conda search rubin-env --channel conda-forge/label/rubin-env_dev
 ```
 
 </details>
@@ -131,7 +131,7 @@ conda search rubin-env --channel conda-forge
 <summary>With mamba</summary>
 
 ```
-mamba search rubin-env --channel conda-forge
+mamba search rubin-env --channel conda-forge/label/rubin-env_dev
 ```
 
 </details>
@@ -140,7 +140,7 @@ mamba search rubin-env --channel conda-forge
 <summary>With pixi</summary>
 
 ```
-pixi search rubin-env --channel conda-forge
+pixi search rubin-env --channel conda-forge/label/rubin-env_dev
 ```
 
 </details>
@@ -150,13 +150,13 @@ pixi search rubin-env --channel conda-forge
 
 ```
 # Search all versions available on your platform:
-mamba repoquery search rubin-env --channel conda-forge
+mamba repoquery search rubin-env --channel conda-forge/label/rubin-env_dev
 
 # List packages depending on `rubin-env`:
-mamba repoquery whoneeds rubin-env --channel conda-forge
+mamba repoquery whoneeds rubin-env --channel conda-forge/label/rubin-env_dev
 
 # List dependencies of `rubin-env`:
-mamba repoquery depends rubin-env --channel conda-forge
+mamba repoquery depends rubin-env --channel conda-forge/label/rubin-env_dev
 ```
 
 </details>

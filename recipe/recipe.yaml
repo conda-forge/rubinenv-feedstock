@@ -1,7 +1,7 @@
 context:
   name: "rubin-env"
-  version: "14.2.0"
-  build_number: 0
+  version: "14.2.0dev"
+  build_number: 3
   linux_gxx_abi_version: 1020
   osx_gxx_abi_version: 1002
 
@@ -121,8 +121,6 @@ outputs:
         - libgdal-core >=3.13.0 # DM-55071
         - libpq >=18,<19
         - libpq ${{ libpq }}.*
-        - if: linux
-          then: liburing ${{ liburing }}.*
         - libxml2 ${{ libxml2 }}.*
         - libxml2-devel ${{ libxml2_devel }}.*
         - llvmlite
@@ -187,7 +185,7 @@ outputs:
         - healsparse >=1.15.0
         - hpgeom >=1.5.0
         - htcondor >=24.0,<24.1
-        - httpx2 >=2.2.13,<2.18  # RFC-1191, DM-57438
+        - httpx2 >=2.2.13 # RFC-1191
         - humanize >=4.16.0
         - idds-client >=2.6.1
         - idds-doma >=2.6.1
@@ -259,9 +257,9 @@ outputs:
         - sphinxcontrib-doxylink >=1.13
         - sphinx-automodapi >=0.22.0
         - sphinx-click >=6.2.0
-        - sqlalchemy >=2.0.54,<2.1 # DM-56242
+        - sqlalchemy >=2.0.54,<2.2
         - sqlite >=3.53
-        - starlink-pyast >=4.2,<=4.4.0
+        - starlink-pyast >=4.2,<5.0
         - threadpoolctl >=3.7.0
         - torchvision >=0.26.0
         - tqdm >=4.70.0
